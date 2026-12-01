@@ -44,6 +44,14 @@ Working name Swatch / Swatchwear (placeholder). Dark, camera-first UI already sp
 - `PLAN.md` (flow, data model, risks, milestones) and `CLAUDE.md` (decisions).
 - Absent: real test portraits, real-device performance numbers, user research. Do not invent any.
 
+## Non-goals
+
+Stated in `CLAUDE.md` and this file's Capabilities section:
+- No fabric library or snapped fabric photos in v1; the fabric is the live camera only.
+- No generative AI for realism.
+- No accounts, backend or network.
+Anything further: PROPOSED (inferred from `CLAUDE.md` "Scope: ... Save + share snapshots"): no social feed, community or hosted sharing features; output is a saved and shared snapshot only; owner to confirm.
+
 ## Product Principles
 
 1. The camera feed is the hero; chrome stays out of its way.

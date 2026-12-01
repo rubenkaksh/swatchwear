@@ -1,5 +1,9 @@
 # Swatchwear — fabric try-on app (Flutter)
 
+> **Mission:** read `PRODUCT.md` before acting. Check every task against its Product Purpose
+> and Non-goals. If a task, a design or a shortcut works against either, stop and tell the
+> user before doing it.
+
 Handoff from a planning session in the Claude app (2026-10-29). Read this file, `PLAN.md` and `design/README.md` before starting work.
 
 ## What we're building
@@ -45,7 +49,7 @@ Screens: Portraits (home) → Cutout editor → Live try-on → Look review → 
 - Design canvas: https://claude.ai/artifact/JM3MekagsJMJy7wMM8ncSq
 
 ## Working preferences
-- Ask clarifying questions before starting a task; prefer multiple-choice options.
+- Orders run now (global Rule 11 S2): ask first only for a decision only the user holds or a destructive step, otherwise act and state assumptions in one line; when asking, prefer multiple-choice options.
 - Keep responses short. Give implementation steps as a markdown checklist instead of full written-out code unless asked.
 
 ## Next step
